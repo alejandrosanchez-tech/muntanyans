@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Els Muntanyans – El bloc</title>
+<meta name="claude:search" content="Bloc escolar sobre Els Muntanyans, l’espai natural de dunes i aiguamolls de Torredembarra i Creixell. Explica la localització, la flora, la fauna, l’ecosistema, les amenaces i la protecció. Principalment en català, amb una secció en castellà i una en anglès. Disseny net, tipus bloc o revista digital.">
+<style>
+:root{--bg:#fbf8f1;--fg:#1f2a24;--mut:#5b6a61;--card:#fff;--acc:#1d6b5a;--acc2:#e8b04a;--line:#e3ddcc;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141b17;--fg:#e9efe9;--mut:#9fb0a6;--card:#1c2621;--acc:#5fc2a6;--acc2:#e8b04a;--line:#2b3830;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141b17;--fg:#e9efe9;--mut:#9fb0a6;--card:#1c2621;--acc:#5fc2a6;--acc2:#e8b04a;--line:#2b3830;color-scheme:dark}
+html{scroll-padding-top:70px;scroll-behavior:smooth;height:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 Georgia,"Times New Roman",serif}
+h1,h2,h3,nav{font-family:"Trebuchet MS",Helvetica,Arial,sans-serif}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5;display:flex;gap:.2rem 1.1rem;flex-wrap:wrap;padding:.7rem 1.2rem;font-size:.9rem}
+nav a{color:var(--fg);text-decoration:none;font-weight:600}nav a:hover{color:var(--acc)}
+header{padding:4rem 1.2rem 3rem;text-align:center;background:linear-gradient(180deg,var(--acc) 0,transparent 160%);}
+header h1{font-size:clamp(2.4rem,7vw,4.2rem);margin:0;color:var(--fg)}
+header p{max-width:34rem;margin:1rem auto 0;color:var(--mut);font-size:1.15rem}
+.tag{display:inline-block;background:var(--acc2);color:#2a1d00;font:700 .75rem/1 sans-serif;padding:.4rem .7rem;border-radius:99px;letter-spacing:.08em;margin-bottom:1rem}
+main{max-width:46rem;margin:0 auto;padding:0 1.2rem 3rem}
+section{padding:2.2rem 0;border-bottom:1px solid var(--line)}
+h2{font-size:1.8rem;color:var(--acc);margin:0 0 .8rem}h3{margin:1.4rem 0 .3rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:.8rem;margin:1.2rem 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem;text-align:center}
+.stat b{display:block;font:700 1.7rem sans-serif;color:var(--acc)}.stat span{font-size:.85rem;color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--acc2);border-radius:10px;padding:.8rem 1.1rem;margin:1rem 0}
+.tl{list-style:none;padding:0;border-left:3px solid var(--acc);margin:1rem 0 0 .4rem}
+.tl li{padding:0 0 1rem 1.2rem}.tl b{color:var(--acc);font-family:sans-serif}
+.lang{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.2rem 1.5rem;margin:1.5rem 0}
+.lang h2{margin-top:0}
+#bar{position:fixed;top:0;left:0;height:4px;width:0;background:var(--acc2);z-index:9}
+.reveal{opacity:0;transform:translateY(18px);transition:.6s}.reveal.in{opacity:1;transform:none}
+.btns{display:flex;flex-wrap:wrap;gap:.5rem;margin:.8rem 0}
+.btns button,.opt,#tm{font:600 .9rem sans-serif;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:99px;padding:.5rem .95rem;cursor:pointer}
+.btns button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;min-height:5rem}
+.sea{height:46px;border-radius:10px;background:linear-gradient(90deg,#3d8fc4 0,#3d8fc4 18%,#e8d9a8 18%,#e8d9a8 38%,#a9b97a 38%,#a9b97a 62%,#7fa08a 62%,#7fa08a 82%,#5c8a99 82%);margin:.8rem 0 0;display:flex;font:600 .7rem sans-serif;color:#1b2a22}
+.sea i{flex:1;text-align:center;line-height:46px;font-style:normal}
+.fl li{transition:.3s}.fl li.hide{display:none}
+.opt{display:block;width:100%;text-align:left;border-radius:10px;margin:.4rem 0}.opt.ok{background:#2f8f5b;color:#fff}.opt.ko{background:#b5483a;color:#fff}
+#tm{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:9;box-shadow:0 2px 8px #0003}
+footer{text-align:center;color:var(--mut);font-size:.85rem;padding:2rem 1.2rem}
+</style>
+</head>
+<body>
+<div id="bar"></div><button id="tm" aria-label="Canvia el tema">🌓</button>
+<nav>
+<a href="#mediambient">Medi natural</a><a href="#flora">Flora</a><a href="#fauna">Fauna</a><a href="#historia">Història i protecció</a><a href="#quiz">Joc</a><a href="#castella">Castellano</a><a href="#english">English</a>
+</nav>
+<header>
+<span class="tag">ESPAI D’INTERÈS NATURAL</span>
+<h1>Els Muntanyans</h1>
+<p>Dunes, llacunes i ocells a la costa de Torredembarra i Creixell: un tresor natural que es va salvar a temps.</p>
+</header>
+<main>
+
+<section id="mediambient">
+<h2>Un racó de costa viva</h2>
+<p>Els Muntanyans, també coneguts com els Salats i Muntanyans, formen un espai natural de platja, dunes i aiguamolls. Oficialment es diu <b>Platja de Torredembarra i Creixell</b>, i és un Espai d’Interès Natural (EIN) del Pla d’espais d’interès natural (PEIN) de Catalunya.</p>
+<div class="grid">
+<div class="stat"><b>62 ha</b><span>superfície protegida</span></div>
+<div class="stat"><b>3,5 km</b><span>de llargada</span></div>
+<div class="stat"><b>100–300 m</b><span>d’amplada</span></div>
+<div class="stat"><b>1992</b><span>primera protecció</span></div>
+</div>
+<h3>Localització</h3>
+<p>Es troba al Tarragonès, entre la via del tren i el mar. Queda a uns 14 km al nord de Tarragona i a uns 90 km al sud de Barcelona. Ocupa dos termes municipals: Torredembarra (35 ha) i Creixell (27 ha, la zona del Gorg).</p>
+<h3>Tipus d’ecosistema</h3>
+<p>És un ecosistema <b>litoral</b> que combina un sistema dunar i unes llacunes salabroses o maresmes. La zona de Torredembarra és de les poques platges relativament extenses que s’han conservat sense urbanitzar entre el delta del Llobregat i el de l’Ebre. Hi arriba, entre altres, el torrent del Mas Mercader. Per això els Muntanyans són un lloc de descans important per a les aus migratòries.</p>
+<div class="card">La Directiva Hàbitats de la Unió Europea (92/43/CEE) inclou diversos dels hàbitats presents als Muntanyans entre els que cal protegir, i alguns amb caràcter prioritari.</div>
+</section>
+
+<section id="flora">
+<h2>Flora</h2>
+<p>La vegetació s’ordena en franges paral·leles al mar, segons la distància i la salinitat:</p>
+<p><b>Clica una franja</b> del perfil per descobrir-ne les plantes:</p>
+<div class="sea" id="sea"><i>Mar</i><i>Platja</i><i>Dunes</i><i>Rereduna</i><i>Salobrar</i></div>
+<div class="btns" id="zb"><button data-z="0">Platja</button><button data-z="1">Dunes properes</button><button data-z="2">Dunes fixades</button><button data-z="3">Rereduna</button><button data-z="4">Salobrars</button></div>
+<div class="panel" id="zp">Tria una franja per començar.</div>
+<p>Una amenaça per a la flora són les plantes al·lòctones, que arriben amb les urbanitzacions i els jardins del voltant.</p>
+</section>
+
+<section id="fauna">
+<h2>Fauna</h2>
+<p>Els ocells són els grans protagonistes dels Muntanyans, tot i que hi viuen més grups d’animals.</p>
+<div class="btns" id="fb"><button class="on" data-g="all">Tots</button><button data-g="o">Ocells</button><button data-g="r">Reptils</button><button data-g="i">Invertebrats</button></div>
+<ul class="fl">
+<li data-g="o"><b>Ocells nidificants:</b> el corriol camanegre (<i>Charadrius alexandrinus</i>) fa el niu a la sorra, i per això és molt sensible a les molèsties.</li>
+<li data-g="o"><b>Ocells de pas i hivernants:</b> xatracs, fumarells, anàtids i limícols, que aprofiten les llacunes. Fins i tot s’hi han vist flamencs procedents de la Camarga.</li>
+<li data-g="r"><b>Reptils:</b> la sargantana cua-roja i la sargantana cua-llarga.</li>
+<li data-g="i"><b>Invertebrats:</b> diversos coleòpters que viuen a la sorra (psammòfils).</li>
+</ul>
+</section>
+
+<section id="historia">
+<h2>Per què van estar en perill? Com es van salvar?</h2>
+<h3>Les amenaces</h3>
+<p>La costa entre Vilanova i la Geltrú i Torredembarra va patir una proliferació caòtica d’urbanitzacions a primera línia de mar. Els Muntanyans en van quedar encerclats: la línia del tren, les urbanitzacions i la xarxa viària els van aïllar d’altres espais naturals. A això s’hi sumen la pressió turística, el pas de vehicles, les passeres i camins que malmetien les dunes, la brutícia i les espècies invasores. Fins i tot recentment la premsa ha informat d’una investigació judicial per abocaments d’aigües a les llacunes.</p>
+<h3>Cronologia de la protecció</h3>
+<ul class="tl">
+<li class="tli"><b>1992</b> La zona de Torredembarra (35 ha) queda protegida: es prohibeix l’entrada de vehicles motoritzats, es defineixen itineraris i comença la restauració.</li>
+<li><b>1993</b> El GEPEC (Grup d’Estudi i Protecció dels Ecosistemes del Camp) elabora un informe científic sobre els valors naturals de la zona.</li>
+<li><b>1997</b> S’aprova el Pla especial de protecció del medi natural i del paisatge de la Platja de Torredembarra.</li>
+<li><b>2002</b> Se suprimeix la passera nord, perquè la gent caminava per sobre les dunes.</li>
+<li><b>2005</b> Després de llargues reivindicacions, s’hi incorporen 27 ha de Creixell (el Gorg). Els dos espais s’uneixen en un sol EIN de 62 ha.</li>
+</ul>
+<div class="card">Estar protegit ajuda, però no n’hi ha prou: cal que les persones que el visiten respectin els itineraris, no entrin amb gossos ni vehicles i no deixin deixalles.</div>
+</section>
+
+<section id="quiz">
+<h2>Posa’t a prova</h2>
+<p>Quant en saps, dels Muntanyans?</p>
+<div id="q" class="panel"></div>
+</section>
+
+<section id="castella">
+<div class="lang" lang="es">
+<h2>Resumen en castellano</h2>
+<p>Els Muntanyans es un espacio natural de dunas y humedales de unas 62 hectáreas situado entre Torredembarra y Creixell (Tarragona), unos 14 km al norte de Tarragona. Es una de las pocas playas extensas del litoral catalán que mantienen sus valores naturales, y sirve de refugio a aves migratorias como flamencos, charranes o el chorlitejo patinegro.</p>
+<p>Estuvo amenazado por la urbanización del litoral, el turismo y el paso de vehículos. La parte de Torredembarra se protegió en 1992 y en 2005 se añadió la de Creixell, formando un único Espacio de Interés Natural. Su conservación depende, en gran medida, de que los visitantes respeten el entorno.</p>
+</div>
+</section>
+
+<section id="english">
+<div class="lang" lang="en">
+<h2>Summary in English</h2>
+<p>Els Muntanyans is a 62-hectare coastal nature area of dunes and brackish lagoons between Torredembarra and Creixell, about 14 km north of Tarragona. It is one of the few extensive beaches on the Catalan coast that still keeps its natural character, and it is an important stopover for migratory birds such as flamingos, terns and the Kentish plover.</p>
+<p>It was endangered by unplanned coastal development, tourism and vehicles. The Torredembarra part was protected in 1992 and the Creixell part (el Gorg) joined in 2005, forming a single protected area. Protection helps, but visitors must also respect the dunes and the wildlife.</p>
+</div>
+</section>
+
+</main>
+<footer>
+Fonts consultades: Enciclopèdia Catalana, GEPEC-EdC, Generalitat de Catalunya (ACA), Recull de Treballs, treballs acadèmics i premsa local. Bloc escolar sobre Els Muntanyans.
+</footer>
+<script>
+var Z=["<b>Platja:</b> sorra nua i restes de fanerògames marines. Hi nidifica el corriol camanegre.","<b>Dunes properes al mar:</b> gram de mar (<i>Agropyron junceum</i>), que ja resisteix el vent i la sal.","<b>Dunes fixades:</b> borró o jonça de sorra (<i>Ammophila arenaria</i>), que subjecta la sorra amb les arrels.","<b>Rereduna:</b> comunitats de <i>Crucianella maritima</i>, més estables i protegides del vent.","<b>Salobrars:</b> joncs i plantes adaptades a la sal, algunes ben rares als Països Catalans, com <i>Limonium girardianum</i> i <i>Juncus minutulus</i>."];
+function $(s){return document.querySelector(s)}
+function zone(n){$('#zp').innerHTML=Z[n];document.querySelectorAll('#zb button').forEach(function(b,i){b.classList.toggle('on',i==n)})}
+document.querySelectorAll('#zb button').forEach(function(b,i){b.onclick=function(){zone(i)}});
+document.querySelectorAll('#sea i').forEach(function(e,i){e.style.cursor='pointer';e.onclick=function(){zone(Math.max(0,i-1))}});
+document.querySelectorAll('#fb button').forEach(function(b){b.onclick=function(){document.querySelectorAll('#fb button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');document.querySelectorAll('.fl li').forEach(function(l){l.classList.toggle('hide',b.dataset.g!='all'&&l.dataset.g!=b.dataset.g)})}});
+var Q=[["Quantes hectàrees protegides té l’espai actual?",["35","62","27"],1],["En quin any es va protegir la zona de Torredembarra?",["1992","2005","2002"],0],["Quina part es va afegir l’any 2005?",["El Mas Mercader","La Nòria","El Gorg, a Creixell"],2],["On fa el niu el corriol camanegre?",["A la sorra","Als arbres","Als joncs flotants"],0]];
+var qi=0,sc=0;
+function ask(){var p=$('#q');if(qi>=Q.length){p.innerHTML='<b>Has fet '+sc+' de '+Q.length+'.</b> '+(sc==Q.length?'Perfecte! 🦩':'Torna-ho a provar!')+'<br><br><button class="opt" id="rs">Reinicia</button>';$('#rs').onclick=function(){qi=0;sc=0;ask()};return}
+var x=Q[qi];p.innerHTML='<b>'+(qi+1)+'/'+Q.length+'.</b> '+x[0];x[1].forEach(function(t,i){var b=document.createElement('button');b.className='opt';b.textContent=t;b.onclick=function(){var bs=p.querySelectorAll('.opt');bs.forEach(function(e){e.disabled=true});bs[x[2]].classList.add('ok');if(i==x[2])sc++;else b.classList.add('ko');setTimeout(function(){qi++;ask()},1100)};p.appendChild(b)})}
+ask();
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in')})},{threshold:.1});
+document.querySelectorAll('section,.tli,.stat').forEach(function(e){e.classList.add('reveal');io.observe(e)});
+window.addEventListener('scroll',function(){var h=document.documentElement;$('#bar').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'});
+$('#tm').onclick=function(){var r=document.documentElement,d=r.dataset.theme?r.dataset.theme=='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=d?'light':'dark'};
+</script>
+</body>
+</html>
